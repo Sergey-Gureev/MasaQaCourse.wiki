@@ -1,1 +1,1 @@
-http://joxi.ru/Y2LnlZYtxzagOr[IMAGE](http://joxi.ru/Y2LnlZYtxzagOr)
+bug in jira1. [IMAGE](http://joxi.ru/Y2LnlZYtxzagOr)
