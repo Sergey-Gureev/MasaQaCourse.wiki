@@ -1,4 +1,4 @@
-# Test-Plan for idemo.bspb.ru 
+# Test-cases 
 log: demo   
 pass: demo   
 sms-code: 0000   
