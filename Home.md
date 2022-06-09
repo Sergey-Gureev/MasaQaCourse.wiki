@@ -18,5 +18,5 @@ Security
 Сompatibility   
 ## Test Case Examples: [Test Case Examples](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Test-Case-Examples).    
 ## Test Checklist Examples: [Check List Examples](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Check-List-Examples).   
-## Test cases for the automation:   
-## Defects Examples:   
+## Test cases for the automation:   [Test Cases for automation](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Test-Cases-for-automation)
+## Defects Examples:   [bug in Jira](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Bugs-in-Jira).
