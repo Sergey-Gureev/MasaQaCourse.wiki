@@ -2,7 +2,7 @@ Final Project Example of Masa QA Course
 
 Software under testing (SUT):
 
-The decomposition of the list of functions is presented in a mind map: [Mind Map idemo.bspb.ru](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Mind-Map-idemo.bspb.ru)
+The decomposition of the list of functions is presented in a mind map: [Mind Map](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Mind-Map-idemo.bspb.ru)
 
 The list of priority functions and components that are involved in the work:
 
