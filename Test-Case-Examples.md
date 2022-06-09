@@ -2,29 +2,31 @@
 ![test-plan-idemo bspb ru](https://user-images.githubusercontent.com/107174753/172796367-8cb7c036-64f6-4b55-b131-059b9ecd2138.png)
 
 ***
+***
+
 
 ## executed test-plan
 <img width="1440" alt="executed test-plan" src="https://user-images.githubusercontent.com/107174753/172798387-12b1bdc3-483b-49e2-b1f8-8e2468cca637.png">
+
+***
+***
 
 ## executed Test-Case [Main page golden flow]
 <img width="1440" alt="Main page golden flow" src="https://user-images.githubusercontent.com/107174753/172799677-f998f2e1-697a-4a0a-9ec8-9a87707511a0.png">
 
 ***
-
 ***
 
 ## executed Test-Case [Overview page golden flow]
 <img width="1440" alt="Overview page golden flow" src="https://user-images.githubusercontent.com/107174753/172801125-ef464371-9ec9-49ac-b3f8-7f785f083bd6.png">
 
 ***
-
 ***
 
 ## Test-Case [Payments page golden flow]
 <img width="1440" alt="Payments page golden flow" src="https://user-images.githubusercontent.com/107174753/172802725-7d978b11-5970-453c-8266-b04829c533b3.png">
 
 ***
-
 ***
 
 ## Test-Case [Rename account page golden flow]
