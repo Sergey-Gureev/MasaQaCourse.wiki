@@ -1,7 +1,7 @@
 # Test-Plan for idemo.bspb.ru 
-log:demo
-pass: demo
-sms-code: 0000
+log:demo\n
+pass: demo\n
+sms-code: 0000\n
 ![test-plan-idemo bspb ru](https://user-images.githubusercontent.com/107174753/172796367-8cb7c036-64f6-4b55-b131-059b9ecd2138.png)
 
 ***
