@@ -29,6 +29,6 @@
 ***
 ***
 
-## Test-Case [Rename account page golden flow]
+## Test-Case [Rename account golden flow]
 ![rename account test-case](https://user-images.githubusercontent.com/107174753/172803301-449e1bc0-0f74-46fd-9721-60f3a1f031e7.png)
 
