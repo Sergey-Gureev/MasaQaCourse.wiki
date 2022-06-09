@@ -11,11 +11,11 @@ Payments
 Accounts    
 Overview    
 Settings   
-Determining the required types of testing:
-Functional testing
-Security
+Determining the required types of testing:     
+Functional testing   
+Security   
 Сompatibility   
-Test Case Examples: https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Test-Cases
-Test Checklist Examples: [Check List Examples](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Check-List-Examples)
-Test cases for the automation:
-Defects Examples:
+Test Case Examples: [Test Case Examples](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Test-Case-Examples).    
+Test Checklist Examples: [Check List Examples](https://github.com/Sergey-Gureev/MasaQaCourse/wiki/Check-List-Examples).   
+Test cases for the automation:   
+Defects Examples:   
