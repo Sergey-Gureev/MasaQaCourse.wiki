@@ -7,10 +7,10 @@ The decomposition of the list of functions is presented in a mind map: [Mind Map
 ## The list of priority functions and components that are involved in the work:
 
 Authorization  
+Settings  
+Overview   
+Accounts     
 Payments   
-Accounts    
-Overview    
-Settings   
   
 ## Determining the required types of testing:     
 Functional testing   
